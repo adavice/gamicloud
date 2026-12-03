@@ -108,11 +108,6 @@ h6 {
 	letter-spacing: 1px;
 }
 
-h2,
-h3 {
-	/*text-shadow: 0 0 10px #fff;*/
-}
-
 .bright_line {
 	display: none;
 	position: absolute;
@@ -124,7 +119,7 @@ h3 {
 }
 
 p {
-	margin: 0;
+	margin: 0 0 8px 0;
 }
 
 ul {
